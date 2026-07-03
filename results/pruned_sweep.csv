@@ -1,0 +1,13 @@
+vocab,filters,params,test_acc,test_loss,path
+5,48,14935,91.16,0.2553,models/pruned_5w_48f.keras
+5,32,7911,86.22,0.4247,models/pruned_5w_32f.keras
+5,16,2935,61.35,0.9031,models/pruned_5w_16f.keras
+10,48,15180,88.46,0.3712,models/pruned_10w_48f.keras
+10,32,8076,83.34,0.5296,models/pruned_10w_32f.keras
+10,16,3020,61.78,1.2778,models/pruned_10w_16f.keras
+20,48,15670,85.0,0.4878,models/pruned_20w_48f.keras
+20,32,8406,79.83,0.6943,models/pruned_20w_32f.keras
+20,16,3190,36.67,2.1434,models/pruned_20w_16f.keras
+35,48,16405,86.33,0.4929,models/pruned_35w_48f.keras
+35,32,8901,76.1,0.8403,models/pruned_35w_32f.keras
+35,16,3445,30.67,2.4169,models/pruned_35w_16f.keras

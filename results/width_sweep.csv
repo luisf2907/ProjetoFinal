@@ -1,0 +1,9 @@
+vocab,filters,params,test_acc,test_loss,path
+5,32,7911,81.47,0.5593,models/width_5w_32f.keras
+5,16,2935,66.91,0.8985,models/width_5w_16f.keras
+10,32,8076,79.37,0.6436,models/width_10w_32f.keras
+10,16,3020,38.34,1.663,models/width_10w_16f.keras
+20,32,8406,77.67,0.7516,models/width_20w_32f.keras
+20,16,3190,36.4,2.018,models/width_20w_16f.keras
+35,32,8901,68.02,1.1521,models/width_35w_32f.keras
+35,16,3445,19.04,2.931,models/width_35w_16f.keras

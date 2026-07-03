@@ -1,0 +1,5 @@
+vocab,filters,params,test_acc,test_loss,path
+5,48,14935,86.55,0.4027,models/width_5w_48f.keras
+10,48,15180,84.05,0.469,models/width_10w_48f.keras
+20,48,15670,80.99,0.6595,models/width_20w_48f.keras
+35,48,16405,83.42,0.594,models/width_35w_48f.keras

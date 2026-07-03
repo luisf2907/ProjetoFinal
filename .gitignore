@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dataset (baixado por setup_data.sh, ~2.3 GB)
+data/speech_commands/
+
+# Cache do tf.data (regenerado no primeiro treino)
+cache/
+
+# TFLite intermediário — regenerado a partir de models/ por
+# ptq_int8.py / fp32_tflite.py / eval_grid.py
+models_tflite/

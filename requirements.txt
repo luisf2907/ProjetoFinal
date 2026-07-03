@@ -1,0 +1,8 @@
+tensorflow
+numpy
+scikit-learn
+matplotlib
+librosa
+
+# Opcional — apenas para inferência pelo microfone (infer.py --mic, live_infer.py)
+# sounddevice
